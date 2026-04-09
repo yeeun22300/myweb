@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예은이의 모카 테마 자기소개 🤎</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Jua', sans-serif;
+            background-color: #FFF0F5; /* 사랑스러운 연핑크 톤 */
+            background-image: radial-gradient(#FFB6C1 20%, transparent 20%), radial-gradient(#FFB6C1 20%, transparent 20%);
+            background-position: 0 0, 25px 25px;
+            background-size: 50px 50px;
+        }
+
+        .mocha-card {
+            background-color: #FFFFFF;
+            border: 4px dashed #FF69B4; /* 핑크색 테두리 */
+            border-radius: 2rem;
+            box-shadow: 0 10px 25px rgba(255, 105, 180, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .mocha-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3);
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translate(0,  0px); }
+            50% { transform: translate(0, 10px); }
+            100% { transform: translate(0, -0px); }
+        }
+
+        .text-mocha { color: #5C4033; }
+        .text-pink-mocha { color: #D87093; }
+        .bg-mocha-light { background-color: #FFF0F5; }
+        .bg-pink-light { background-color: #FFE4E1; }
+        .bg-mocha-main { background-color: #FF69B4; }
+
+        /* 커스텀 스크롤바 */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFF0F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFB6C1;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FF69B4;
+        }
+
+        /* 폴라로이드 사진(그림) 스타일 추가 */
+        .polaroid {
+            background: #fff;
+            padding: 1.5rem 1.5rem 2.5rem 1.5rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 1px solid #f8f8f8;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .polaroid:hover {
+            transform: scale(1.05) rotate(0deg) !important;
+            z-index: 10;
+            box-shadow: 0 12px 24px rgba(255, 105, 180, 0.25);
+        }
+    </style>
+</head>
+<body class="text-mocha min-h-screen py-10 px-4">
+
+    <!-- 메인 컨테이너 -->
+    <div class="max-w-3xl mx-auto mocha-card relative overflow-hidden">
+        
+        <!-- 장식용 요소들 -->
+        <div class="absolute top-4 left-4 text-4xl floating opacity-80" style="animation-delay: 0s;">☕</div>
+        <div class="absolute top-10 right-8 text-4xl floating opacity-80" style="animation-delay: 1s;">🎀</div>
+        <div class="absolute bottom-10 left-8 text-4xl floating opacity-80" style="animation-delay: 1.5s;">🤎</div>
+        <div class="absolute bottom-4 right-4 text-4xl floating opacity-80" style="animation-delay: 0.5s;">🐶</div>
+
+        <!-- 헤더 영역 -->
+        <header class="text-center pt-12 pb-8 px-6">
+            <div class="w-32 h-32 mx-auto bg-pink-light rounded-full border-4 border-[#C19A6B] flex items-center justify-center mb-4 shadow-inner overflow-hidden">
+                <img src="images/3.png" alt="예은이 프로필 사진" class="w-full h-full object-cover">
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-2 tracking-wide">
+                안녕! 나는 <span class="text-pink-mocha">김예은</span>이야 🤎
+            </h1>
+            <p class="text-xl md:text-2xl text-[#8B5A2B] mt-2">
+                "산리오 <strong class="text-pink-mocha">모카</strong>를 제일 좋아하는 따뜻한 사람!"
+            </p>
+        </header>
+
+        <div class="px-6 md:px-12 pb-12 space-y-8">
+            
+            <!-- 현재 상태 섹션 (그림 형태) -->
+            <section>
+                <h2 class="text-2xl font-bold border-b-2 border-dashed border-[#FFB6C1] pb-2 mb-6 flex items-center">
+                    <span class="text-3xl mr-2">🎨</span> 나의 현재 상태 (그림 일기)
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 신체적 건강 -->
+                    <div class="polaroid transform rotate-[-3deg]">
+                        <div class="text-7xl mb-4 bg-[#FFF0F5] rounded-xl py-10 text-center flex items-center justify-center border border-[#FFE4E1]">🔋</div>
+                        <h3 class="font-bold text-lg mb-1 text-center text-[#FF69B4]">신체적 건강</h3>
+                        <p class="text-md text-[#888] text-center font-sans text-sm mt-2">"체력이 별로 좋지 않음 ㅠㅠ"</p>
+                    </div>
+                    <!-- 정신적 건강 -->
+                    <div class="polaroid transform rotate-[2deg]">
+                        <div class="text-7xl mb-4 bg-[#FFF0F5] rounded-xl py-10 text-center flex items-center justify-center border border-[#FFE4E1]">🌀</div>
+                        <h3 class="font-bold text-lg mb-1 text-center text-[#FF69B4]">정신적 건강</h3>
+                        <p class="text-md text-[#888] text-center font-sans text-sm mt-2">"피곤하고 집중력이 낮아진 상태"</p>
+                    </div>
+                    <!-- 관계적 건강 -->
+                    <div class="polaroid transform rotate-[-1deg]">
+                        <div class="text-7xl mb-4 bg-[#FFF0F5] rounded-xl py-10 text-center flex items-center justify-center border border-[#FFE4E1]">💖</div>
+                        <h3 class="font-bold text-lg mb-1 text-center text-[#FF69B4]">관계적 건강</h3>
+                        <p class="text-md text-[#888] text-center font-sans text-sm mt-2">"친구, 가족, 선생님과의 관계 짱!"</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 나를 표현하는 키워드 섹션 (그림 형태) -->
+            <section>
+                <h2 class="text-2xl font-bold border-b-2 border-dashed border-[#FFB6C1] pb-2 mb-6 flex items-center mt-10">
+                    <span class="text-3xl mr-2">🖼️</span> 나를 표현하는 그림 앨범
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="polaroid transform rotate-[2deg]">
+                        <img src="images/1.png" alt="가장 상쾌한 순간" class="w-full h-40 object-cover bg-[#FFF0F5] rounded-xl mb-4 border border-[#FFE4E1]">
+                        <h3 class="text-lg font-bold text-center text-[#FF69B4]">가장 상쾌한 순간</h3>
+                        <p class="text-sm text-[#888] text-center mt-2 font-sans">잠을 8시간 푹 자고 일어났을 때!</p>
+                    </div>
+
+                    <div class="polaroid transform rotate-[-2deg]">
+                        <img src="images/2.jpeg" alt="에너지 충전 활동" class="w-full h-40 object-cover bg-[#FFF0F5] rounded-xl mb-4 border border-[#FFE4E1]">
+                        <h3 class="text-lg font-bold text-center text-[#FF69B4]">에너지 충전 활동</h3>
+                        <p class="text-sm text-[#888] text-center mt-2 font-sans">친구, 가족들과 신나게 놀러 가기!</p>
+                    </div>
+
+                    <div class="polaroid transform rotate-[1deg] md:col-span-2 md:w-1/2 md:mx-auto">
+                        <div class="text-6xl mb-4 bg-[#FFF0F5] rounded-xl py-8 text-center border border-[#FFE4E1]">🏡🤎</div>
+                        <h3 class="text-lg font-bold text-center text-[#FF69B4]">가장 편안한 장소</h3>
+                        <p class="text-sm text-[#888] text-center mt-2 font-sans">뭐니뭐니해도 '우리 집'이 최고!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 마무리 푸터 -->
+            <footer class="text-center pt-6 mt-10 border-t border-[#FFB6C1]">
+                <p class="text-lg">
+                    모카처럼 따뜻하고 다정한 <strong class="text-pink-mocha">예은이의 핑크빛 공간</strong>에 와줘서 고마워! ☕🎀
+                </p>
+                <button onclick="cheerUp()" class="mt-4 bg-[#FF69B4] text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-[#FF1493] transition-colors shadow-lg active:transform active:scale-95">
+                    예은이 응원하기! 🎀
+                </button>
+                <p id="cheer-message" class="mt-3 text-pink-mocha font-bold hidden opacity-0 transition-opacity duration-500"></p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        const cheerMessages = [
+            "고마워! 덕분에 에너지가 충전됐어! 🔋✨",
+            "우와! 피곤함이 싹 날아가는 기분이야! 🤎",
+            "헤헤, 너도 오늘 모카처럼 달콤한 하루 보내! ☕🎀",
+            "응원해줘서 고마워! 오늘도 화이팅할게! 💖"
+        ];
+
+        function cheerUp() {
+            const messageEl = document.getElementById('cheer-message');
+            const randomMsg = cheerMessages[Math.floor(Math.random() * cheerMessages.length)];
+            
+            messageEl.textContent = randomMsg;
+            messageEl.classList.remove('hidden');
+            
+            // 약간의 딜레이 후 투명도 조절로 애니메이션 효과
+            setTimeout(() => {
+                messageEl.classList.remove('opacity-0');
+            }, 50);
+
+            // 하트 이펙트 효과 만들기
+            createHearts();
+        }
+
+        function createHearts() {
+            for(let i=0; i<5; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '🤎';
+                heart.style.position = 'fixed';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.top = '100vh';
+                heart.style.fontSize = (Math.random() * 20 + 20) + 'px';
+                heart.style.pointerEvents = 'none';
+                heart.style.transition = 'all 2s ease-out';
+                heart.style.zIndex = '9999';
+                document.body.appendChild(heart);
+
+                setTimeout(() => {
+                    heart.style.top = '-10vh';
+                    heart.style.opacity = '0';
+                    heart.style.transform = `rotate(${Math.random() * 360}deg)`;
+                }, 50);
+
+                setTimeout(() => {
+                    heart.remove();
+                }, 2000);
+            }
+        }
+    </script>
+</body>
+</html>
